@@ -1,4 +1,5 @@
 ﻿using Microsoft.Extensions.Logging;
+using WorldExplorer.Services;
 
 namespace WorldExplorer
 {
@@ -18,7 +19,9 @@ namespace WorldExplorer
 #if DEBUG
     		builder.Logging.AddDebug();
 #endif
-
+            builder.Services.AddSingleton<CountryService>();
+            builder.Services.AddSingleton<UserDataService>();
+            builder.Services.AddSingleton<AppShell>();
             return builder.Build();
         }
     }
