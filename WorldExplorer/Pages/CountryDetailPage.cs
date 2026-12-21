@@ -3,6 +3,7 @@ using WorldExplorer.Services;
 using Microsoft.Maui.Controls.Shapes;
 namespace WorldExplorer.Pages;
 
+//this page shows more info about a selected country - shows details such as capital, population and languages - users can also add or remove a country from their favourites
 public class CountryDetailPage : PageBase
 {
     public CountryDetailPage(CountryService countries, UserDataService userData, Country country) : base(countries, userData)
