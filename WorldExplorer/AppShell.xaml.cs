@@ -1,4 +1,5 @@
-﻿namespace WorldExplorer
+﻿
+namespace WorldExplorer
 {
     public partial class AppShell : Shell
     {
