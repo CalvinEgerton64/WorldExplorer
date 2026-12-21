@@ -26,7 +26,7 @@ public class PageBase : ContentPage
         if (Countries.Countries.Count == 0)
         {
             var message = await Countries.LoadAsync();
-            if (!string.IsNullOrWhiteSpace(message)) await DisplayAlert("Country data", message, "OK");
+            if (!string.IsNullOrWhiteSpace(message)) await DisplayAlertAsync("Country data", message, "OK");
         }
     }
 }
