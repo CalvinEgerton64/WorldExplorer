@@ -41,7 +41,7 @@ public class SettingsPage : PageBase
             await using var source = await file.OpenReadAsync(); await using var target = File.Create(destination); await source.CopyToAsync(target);
             UserData.UpdateSettings(s => s.AvatarPath = destination); _avatar.Source = ImageSource.FromFile(destination);
         }
-        catch (Exception ex) { await DisplayAlert("Image", $"Could not load the image: {ex.Message}", "OK"); }
+        catch (Exception ex) { await DisplayAlertAsync("Image", $"Could not load the image: {ex.Message}", "OK"); }
     }
     private async void RefreshDataAsync()
     {
